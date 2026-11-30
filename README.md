@@ -79,7 +79,7 @@ flowchart LR
 ### 💎 Sovereign Independence vs. Cloud Monopolies
 
 1. **Financial Emancipation**: Eliminates the $500–$3,000/month baseline cloud burn rate before a single customer signs up. Compute runs lean on low-cost bare-metal or sovereign unmanaged VPS nodes.
-2. **Defensive Asymmetry**: Replaces recurring third-party WAF subscriptions with pure-mathematical in-memory shields ([`phylax`](https://github.com/xuoxod/phylax), `bastion`).
+2. **Defensive Asymmetry**: Replaces recurring third-party WAF subscriptions with pure-mathematical in-memory shields ([`phylax`](https://github.com/rmediatech/phylax), `bastion`).
 3. **Cryptographic Assurance**: All mission-critical state transitions and audit trails are permanently anchored to a rolling SHA-256 Merkle blockchain (`sovereign-ledger`), eliminating opaque third-party logging bills.
 4. **Absolute Architectural Ownership**: 100% pure static Musl binaries, zero dynamic glibc dependencies, zero vendor telemetry, zero lock-in.
 
