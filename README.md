@@ -122,3 +122,6 @@ The platform coordinates a unified family of purpose-built edge utilities:
 The software, documentation, and tooling referenced herein are provided strictly under commercial terms for authorized administrative, operational, and research purposes. Operators are exclusively responsible for regulatory compliance, jurisdictional adherence, and network authorization within their respective operational spheres.
 
 &copy; 2026 RMediaTech. All Rights Reserved. Sovereign Edge Platform.
+
+---
+Part of the **[RMediaTech](https://rmediatech.com)** sovereign engineering ecosystem — flat-rate real-time voice & video infrastructure ([Pricing](https://rmediatech.com/#pricing)) and dedicated single-tenant servers ([Inquire](https://rmediatech.com/#dedicated-node-inquiry)).
